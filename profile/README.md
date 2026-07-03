@@ -83,6 +83,6 @@ Key design points:
 
 <div align="center">
 
-**Private notes. Shielded transfers. Stellar-native verification.**
+**Private payments. Shielded transfers. Stellar-native verification.**
 
 </div>
